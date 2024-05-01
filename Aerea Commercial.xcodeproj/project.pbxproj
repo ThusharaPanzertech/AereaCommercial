@@ -1,0 +1,612 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F6AD814E2BE293D3003E45C4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AD814D2BE293D3003E45C4 /* AppDelegate.swift */; };
+		F6AD81502BE293D3003E45C4 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AD814F2BE293D3003E45C4 /* SceneDelegate.swift */; };
+		F6AD81522BE293D3003E45C4 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AD81512BE293D3003E45C4 /* ViewController.swift */; };
+		F6AD81552BE293D3003E45C4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F6AD81532BE293D3003E45C4 /* Main.storyboard */; };
+		F6AD81572BE293F7003E45C4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F6AD81562BE293F7003E45C4 /* Assets.xcassets */; };
+		F6AD815A2BE293F7003E45C4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F6AD81582BE293F7003E45C4 /* LaunchScreen.storyboard */; };
+		F6AD81652BE293F8003E45C4 /* Aerea_CommercialTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AD81642BE293F8003E45C4 /* Aerea_CommercialTests.swift */; };
+		F6AD816F2BE293F8003E45C4 /* Aerea_CommercialUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AD816E2BE293F8003E45C4 /* Aerea_CommercialUITests.swift */; };
+		F6AD81712BE293F8003E45C4 /* Aerea_CommercialUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AD81702BE293F8003E45C4 /* Aerea_CommercialUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F6AD81612BE293F8003E45C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6AD81422BE293D3003E45C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6AD81492BE293D3003E45C4;
+			remoteInfo = "Aerea Commercial";
+		};
+		F6AD816B2BE293F8003E45C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6AD81422BE293D3003E45C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6AD81492BE293D3003E45C4;
+			remoteInfo = "Aerea Commercial";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F6AD814A2BE293D3003E45C4 /* Aerea Commercial.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Aerea Commercial.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6AD814D2BE293D3003E45C4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F6AD814F2BE293D3003E45C4 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		F6AD81512BE293D3003E45C4 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F6AD81542BE293D3003E45C4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F6AD81562BE293F7003E45C4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F6AD81592BE293F7003E45C4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F6AD815B2BE293F7003E45C4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F6AD81602BE293F8003E45C4 /* Aerea CommercialTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Aerea CommercialTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6AD81642BE293F8003E45C4 /* Aerea_CommercialTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aerea_CommercialTests.swift; sourceTree = "<group>"; };
+		F6AD816A2BE293F8003E45C4 /* Aerea CommercialUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Aerea CommercialUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6AD816E2BE293F8003E45C4 /* Aerea_CommercialUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aerea_CommercialUITests.swift; sourceTree = "<group>"; };
+		F6AD81702BE293F8003E45C4 /* Aerea_CommercialUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aerea_CommercialUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F6AD81472BE293D3003E45C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AD815D2BE293F8003E45C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AD81672BE293F8003E45C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F6AD81412BE293D3003E45C4 = {
+			isa = PBXGroup;
+			children = (
+				F6AD814C2BE293D3003E45C4 /* Aerea Commercial */,
+				F6AD81632BE293F8003E45C4 /* Aerea CommercialTests */,
+				F6AD816D2BE293F8003E45C4 /* Aerea CommercialUITests */,
+				F6AD814B2BE293D3003E45C4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F6AD814B2BE293D3003E45C4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6AD814A2BE293D3003E45C4 /* Aerea Commercial.app */,
+				F6AD81602BE293F8003E45C4 /* Aerea CommercialTests.xctest */,
+				F6AD816A2BE293F8003E45C4 /* Aerea CommercialUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F6AD814C2BE293D3003E45C4 /* Aerea Commercial */ = {
+			isa = PBXGroup;
+			children = (
+				F6AD814D2BE293D3003E45C4 /* AppDelegate.swift */,
+				F6AD814F2BE293D3003E45C4 /* SceneDelegate.swift */,
+				F6AD81512BE293D3003E45C4 /* ViewController.swift */,
+				F6AD81532BE293D3003E45C4 /* Main.storyboard */,
+				F6AD81562BE293F7003E45C4 /* Assets.xcassets */,
+				F6AD81582BE293F7003E45C4 /* LaunchScreen.storyboard */,
+				F6AD815B2BE293F7003E45C4 /* Info.plist */,
+			);
+			path = "Aerea Commercial";
+			sourceTree = "<group>";
+		};
+		F6AD81632BE293F8003E45C4 /* Aerea CommercialTests */ = {
+			isa = PBXGroup;
+			children = (
+				F6AD81642BE293F8003E45C4 /* Aerea_CommercialTests.swift */,
+			);
+			path = "Aerea CommercialTests";
+			sourceTree = "<group>";
+		};
+		F6AD816D2BE293F8003E45C4 /* Aerea CommercialUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F6AD816E2BE293F8003E45C4 /* Aerea_CommercialUITests.swift */,
+				F6AD81702BE293F8003E45C4 /* Aerea_CommercialUITestsLaunchTests.swift */,
+			);
+			path = "Aerea CommercialUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F6AD81492BE293D3003E45C4 /* Aerea Commercial */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6AD81742BE293F8003E45C4 /* Build configuration list for PBXNativeTarget "Aerea Commercial" */;
+			buildPhases = (
+				F6AD81462BE293D3003E45C4 /* Sources */,
+				F6AD81472BE293D3003E45C4 /* Frameworks */,
+				F6AD81482BE293D3003E45C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Aerea Commercial";
+			productName = "Aerea Commercial";
+			productReference = F6AD814A2BE293D3003E45C4 /* Aerea Commercial.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6AD815F2BE293F8003E45C4 /* Aerea CommercialTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6AD81772BE293F8003E45C4 /* Build configuration list for PBXNativeTarget "Aerea CommercialTests" */;
+			buildPhases = (
+				F6AD815C2BE293F8003E45C4 /* Sources */,
+				F6AD815D2BE293F8003E45C4 /* Frameworks */,
+				F6AD815E2BE293F8003E45C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6AD81622BE293F8003E45C4 /* PBXTargetDependency */,
+			);
+			name = "Aerea CommercialTests";
+			productName = "Aerea CommercialTests";
+			productReference = F6AD81602BE293F8003E45C4 /* Aerea CommercialTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F6AD81692BE293F8003E45C4 /* Aerea CommercialUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6AD817A2BE293F8003E45C4 /* Build configuration list for PBXNativeTarget "Aerea CommercialUITests" */;
+			buildPhases = (
+				F6AD81662BE293F8003E45C4 /* Sources */,
+				F6AD81672BE293F8003E45C4 /* Frameworks */,
+				F6AD81682BE293F8003E45C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6AD816C2BE293F8003E45C4 /* PBXTargetDependency */,
+			);
+			name = "Aerea CommercialUITests";
+			productName = "Aerea CommercialUITests";
+			productReference = F6AD816A2BE293F8003E45C4 /* Aerea CommercialUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F6AD81422BE293D3003E45C4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					F6AD81492BE293D3003E45C4 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					F6AD815F2BE293F8003E45C4 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F6AD81492BE293D3003E45C4;
+					};
+					F6AD81692BE293F8003E45C4 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F6AD81492BE293D3003E45C4;
+					};
+				};
+			};
+			buildConfigurationList = F6AD81452BE293D3003E45C4 /* Build configuration list for PBXProject "Aerea Commercial" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F6AD81412BE293D3003E45C4;
+			productRefGroup = F6AD814B2BE293D3003E45C4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6AD81492BE293D3003E45C4 /* Aerea Commercial */,
+				F6AD815F2BE293F8003E45C4 /* Aerea CommercialTests */,
+				F6AD81692BE293F8003E45C4 /* Aerea CommercialUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F6AD81482BE293D3003E45C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AD815A2BE293F7003E45C4 /* LaunchScreen.storyboard in Resources */,
+				F6AD81572BE293F7003E45C4 /* Assets.xcassets in Resources */,
+				F6AD81552BE293D3003E45C4 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AD815E2BE293F8003E45C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AD81682BE293F8003E45C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F6AD81462BE293D3003E45C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AD81522BE293D3003E45C4 /* ViewController.swift in Sources */,
+				F6AD814E2BE293D3003E45C4 /* AppDelegate.swift in Sources */,
+				F6AD81502BE293D3003E45C4 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AD815C2BE293F8003E45C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AD81652BE293F8003E45C4 /* Aerea_CommercialTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AD81662BE293F8003E45C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AD816F2BE293F8003E45C4 /* Aerea_CommercialUITests.swift in Sources */,
+				F6AD81712BE293F8003E45C4 /* Aerea_CommercialUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F6AD81622BE293F8003E45C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6AD81492BE293D3003E45C4 /* Aerea Commercial */;
+			targetProxy = F6AD81612BE293F8003E45C4 /* PBXContainerItemProxy */;
+		};
+		F6AD816C2BE293F8003E45C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6AD81492BE293D3003E45C4 /* Aerea Commercial */;
+			targetProxy = F6AD816B2BE293F8003E45C4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F6AD81532BE293D3003E45C4 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F6AD81542BE293D3003E45C4 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		F6AD81582BE293F7003E45C4 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F6AD81592BE293F7003E45C4 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F6AD81722BE293F8003E45C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F6AD81732BE293F8003E45C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F6AD81752BE293F8003E45C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6VNV86QZD5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Aerea Commercial/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panzertech.Aerea-Commercial";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F6AD81762BE293F8003E45C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6VNV86QZD5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Aerea Commercial/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panzertech.Aerea-Commercial";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F6AD81782BE293F8003E45C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6VNV86QZD5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panzertech.Aerea-CommercialTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Aerea Commercial.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Aerea Commercial";
+			};
+			name = Debug;
+		};
+		F6AD81792BE293F8003E45C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6VNV86QZD5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panzertech.Aerea-CommercialTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Aerea Commercial.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Aerea Commercial";
+			};
+			name = Release;
+		};
+		F6AD817B2BE293F8003E45C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6VNV86QZD5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panzertech.Aerea-CommercialUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Aerea Commercial";
+			};
+			name = Debug;
+		};
+		F6AD817C2BE293F8003E45C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6VNV86QZD5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.panzertech.Aerea-CommercialUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Aerea Commercial";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F6AD81452BE293D3003E45C4 /* Build configuration list for PBXProject "Aerea Commercial" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AD81722BE293F8003E45C4 /* Debug */,
+				F6AD81732BE293F8003E45C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6AD81742BE293F8003E45C4 /* Build configuration list for PBXNativeTarget "Aerea Commercial" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AD81752BE293F8003E45C4 /* Debug */,
+				F6AD81762BE293F8003E45C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6AD81772BE293F8003E45C4 /* Build configuration list for PBXNativeTarget "Aerea CommercialTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AD81782BE293F8003E45C4 /* Debug */,
+				F6AD81792BE293F8003E45C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6AD817A2BE293F8003E45C4 /* Build configuration list for PBXNativeTarget "Aerea CommercialUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AD817B2BE293F8003E45C4 /* Debug */,
+				F6AD817C2BE293F8003E45C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F6AD81422BE293D3003E45C4 /* Project object */;
+}
