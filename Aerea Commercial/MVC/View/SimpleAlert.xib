@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Lato-Bold.ttf">
+            <string>Lato-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="oHW-8M-apb" customClass="SimpleAlert" customModule="JuiResidenceUser" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1b9-1s-Wc7">
+                    <rect key="frame" x="25" y="211" width="343" height="430"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hFx-f6-Ioa">
+                            <rect key="frame" x="30" y="335" width="283" height="50"/>
+                            <color key="backgroundColor" red="0.87843137250000003" green="0.81176470590000005" blue="0.70980392160000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="qNU-5f-Tox"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Lato-Bold" family="Lato" pointSize="20"/>
+                            <state key="normal" title="Back">
+                                <color key="titleColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="actionOk:" destination="oHW-8M-apb" eventType="primaryActionTriggered" id="VXw-0d-YKq"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Are you sure you want to delete the following user?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="8" translatesAutoresizingMaskIntoConstraints="NO" id="FCY-e2-Ppc">
+                            <rect key="frame" x="30" y="185" width="283" height="130"/>
+                            <fontDescription key="fontDescription" name="Helvetica-Bold" family="Helvetica" pointSize="20"/>
+                            <color key="textColor" red="0.5568627451" green="0.49803921569999998" blue="0.39607843139999999" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="alert" translatesAutoresizingMaskIntoConstraints="NO" id="GiU-fz-ebb">
+                            <rect key="frame" x="121.66666666666666" y="55" width="100" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="100" id="Z35-dG-lsW"/>
+                                <constraint firstAttribute="width" constant="100" id="rTM-p6-ArN"/>
+                            </constraints>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="hFx-f6-Ioa" firstAttribute="top" secondItem="FCY-e2-Ppc" secondAttribute="bottom" constant="20" id="0O2-Hl-RYi"/>
+                        <constraint firstItem="FCY-e2-Ppc" firstAttribute="centerX" secondItem="1b9-1s-Wc7" secondAttribute="centerX" id="1OV-Ni-rKM"/>
+                        <constraint firstItem="GiU-fz-ebb" firstAttribute="centerX" secondItem="1b9-1s-Wc7" secondAttribute="centerX" id="Gea-2q-VS2"/>
+                        <constraint firstAttribute="trailing" secondItem="hFx-f6-Ioa" secondAttribute="trailing" constant="30" id="Hub-F9-9qS"/>
+                        <constraint firstAttribute="height" constant="430" id="Mox-I3-dS3"/>
+                        <constraint firstItem="GiU-fz-ebb" firstAttribute="top" secondItem="1b9-1s-Wc7" secondAttribute="top" constant="55" id="NXw-lJ-maQ"/>
+                        <constraint firstItem="hFx-f6-Ioa" firstAttribute="centerX" secondItem="1b9-1s-Wc7" secondAttribute="centerX" id="RUz-02-H5I"/>
+                        <constraint firstItem="FCY-e2-Ppc" firstAttribute="top" secondItem="GiU-fz-ebb" secondAttribute="bottom" constant="30" id="TEw-dV-cip"/>
+                        <constraint firstAttribute="trailing" secondItem="FCY-e2-Ppc" secondAttribute="trailing" constant="30" id="Tn6-ek-XrE"/>
+                        <constraint firstItem="hFx-f6-Ioa" firstAttribute="leading" secondItem="1b9-1s-Wc7" secondAttribute="leading" constant="30" id="bpr-IU-dBh"/>
+                        <constraint firstAttribute="bottom" secondItem="hFx-f6-Ioa" secondAttribute="bottom" constant="45" id="lZj-kl-KDz"/>
+                        <constraint firstItem="FCY-e2-Ppc" firstAttribute="leading" secondItem="1b9-1s-Wc7" secondAttribute="leading" constant="30" id="pdm-GL-GT0"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="wjI-zy-mRU"/>
+            <color key="backgroundColor" white="0.0" alpha="0.80195082100000004" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="wjI-zy-mRU" firstAttribute="trailing" secondItem="1b9-1s-Wc7" secondAttribute="trailing" constant="25" id="5bo-qh-F6z"/>
+                <constraint firstItem="1b9-1s-Wc7" firstAttribute="leading" secondItem="wjI-zy-mRU" secondAttribute="leading" constant="25" id="FkH-L7-pNv"/>
+                <constraint firstItem="1b9-1s-Wc7" firstAttribute="centerY" secondItem="oHW-8M-apb" secondAttribute="centerY" id="QA0-lG-aj6"/>
+            </constraints>
+            <connections>
+                <outlet property="btn_Ok" destination="hFx-f6-Ioa" id="CSp-jV-oLb"/>
+                <outlet property="img_Icon" destination="GiU-fz-ebb" id="QMl-Ti-vnD"/>
+                <outlet property="lbl_Message" destination="FCY-e2-Ppc" id="51w-yh-Eu3"/>
+                <outlet property="view_Background" destination="1b9-1s-Wc7" id="NRc-if-Pov"/>
+            </connections>
+            <point key="canvasLocation" x="17.557251908396946" y="37.323943661971832"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="alert" width="108" height="108"/>
+    </resources>
+</document>
